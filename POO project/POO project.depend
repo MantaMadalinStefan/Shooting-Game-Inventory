@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1684966232 source:c:\users\manta\onedrive\desktop\informatica\poo project\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<algorithm>
+
